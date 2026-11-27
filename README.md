@@ -1,7 +1,10 @@
 # helsingModel
+
 HELSING — Methods and Results
+
 HELSING is a manually cycled, 3D-printed repeating pistol crossbow blaster built around compliant mechanisms (structures that move by elastic deflection instead of pinned joints or bearings). It fires 13 mm × 40 mm, ~1 g darts (foam, and dimensionally/mass-matched PLA), is printed in PLA on a Bambu Lab A1 mini, and has a measured muzzle velocity of 5.0 ± 0.6 m/s.
 This document is written from the four project archives (`helSing.v.0-cadFiles.zip`, `helSingMedia.zip`, `helSingScripts.zip`, `helSingDocuments.zip`) and the project brief. Every statement carries an evidence tag, and anything the files do not support is marked not specified in the provided files.
+
 Tag	Meaning
 [BRIEF]	Stated in the project brief; not independently verifiable from the files
 [CAD]	Measured by me directly from the supplied STL/3MF/FCStd meshes
