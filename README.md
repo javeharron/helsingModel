@@ -6,12 +6,18 @@ HELSING is a manually cycled, 3D-printed repeating pistol crossbow blaster built
 This document is written from the four project archives (`helSing.v.0-cadFiles.zip`, `helSingMedia.zip`, `helSingScripts.zip`, `helSingDocuments.zip`) and the project brief. Every statement carries an evidence tag, and anything the files do not support is marked not specified in the provided files.
 
 Tag	Meaning
+
 [BRIEF]	Stated in the project brief; not independently verifiable from the files
+
 [CAD]	Measured by me directly from the supplied STL/3MF/FCStd meshes
-[SCRIPT]	Read from, or reproduced by running, the supplied scripts (`analysis.py` re-run in a scratch copy; output matched the report)
+
+[SCRIPT]	Read from, or reproduced by running, the supplied scripts
 [DOC]	Claimed in the prior report / user guide (PDF, DOCX); a model estimate unless stated
+
 [MEDIA]	Observed in the photos or video
+
 [NS]	Not specified in the provided files
+
 ---
 1. Methods
 1.1 System architecture and design modifications
